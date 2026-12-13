@@ -27,7 +27,7 @@ public class AddPizzaMaker extends HttpServlet {
             String error = checkTaskData(name, surname, patronymic, hourlyPay);
             //Если ошибки нет,то обновляем инфу о клиенте
             if (error == null) {
-                DAO.getInstance().storePizzaMaker(new PizzaMaker(4534, name, surname, patronymic, Integer.parseInt(hourlyPay)));
+                DAO.getInstance().storePizzaMaker(new PizzaMaker(name, surname, patronymic, Integer.parseInt(hourlyPay)));
                 response.sendRedirect("PizzaMakers.jsp");
             } else {
                 request.getSession().setAttribute("error", error);

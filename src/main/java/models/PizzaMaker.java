@@ -14,6 +14,10 @@ public class PizzaMaker {
     //Почасовая оплата
     private int hourlyPay;
 
+    public PizzaMaker(String name, String surname, String patronymic, int hourlyPay) {
+        this(0, name, surname, patronymic, hourlyPay);
+    }
+
     public PizzaMaker(int id, String name, String surname, String patronymic, int hourlyPay) {
         this.id = id;
         this.name = name;

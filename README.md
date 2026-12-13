@@ -2,6 +2,8 @@
 
 A Java Servlet and JSP application for managing pizzeria clients, pizza makers and orders.
 
+> **Historical example · 2017.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
     <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
@@ -43,13 +45,3 @@ from the WAR name. Check the Jetty startup log if you override that context.
 
 The database is opened as `jdbc:hsqldb:file:testdb`. Keep its files together when
 moving the application; the repository also includes a database archive.
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
