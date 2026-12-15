@@ -12,6 +12,9 @@
     <a href="pom.xml"><img alt="HSQLDB" src="https://img.shields.io/badge/HSQLDB-245CA6?style=flat-square"></a>
   </p>
   <p>
+    <a href="https://github.com/Sunagatov/Pizzeria/releases/latest"><img src="https://img.shields.io/github/v/release/Sunagatov/Pizzeria?style=flat-square&amp;logo=github&amp;label=Release" alt="Latest release"></a>
+  </p>
+  <p>
     <a href="https://buymeacoffee.com/lucky_1uck">
       <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
     </a>
@@ -19,6 +22,14 @@
 </div>
 
 > 🕰️ **2017 project.** The instructions use the original toolchain. Use an isolated local environment.
+
+<a name="release-files"></a>
+
+## 📦 Release downloads
+
+[Download the WAR](https://github.com/Sunagatov/Pizzeria/releases/download/v2026.12.15/Pizzeria-2026.12.15.war) · [Release notes](https://github.com/Sunagatov/Pizzeria/releases/latest) · [SHA256SUMS](https://github.com/Sunagatov/Pizzeria/releases/download/v2026.12.15/SHA256SUMS)
+
+Deploy the WAR on a Java 8 compatible javax.servlet server. Use a disposable copy of the project’s HSQLDB `testdb` files in the server working directory. The archive contains the application. The database files are in the tagged source.
 
 ## 🧾 Follow an order
 
