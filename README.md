@@ -1,14 +1,30 @@
-# Pizzeria
+<div align="center">
+  <h1>Pizzeria</h1>
+  <p><strong>🍕 Track a pizza order from the customer’s request to the pizza maker who prepares it.</strong></p>
+  <p>
+    <a href="#run-locally">🚀 Run locally</a> ·
+    <a href="src/main/java/servlets/AddOrder.java">🧾 Order handler</a> ·
+    <a href="#project-layout">🗂️ Layout</a> ·
+    <a href="https://github.com/Sunagatov/Pizzeria/issues">🐛 Issues</a>
+  </p>
+  <p>
+    <a href="pom.xml"><img alt="Java Servlets" src="https://img.shields.io/badge/Java_Servlets-B45309?style=flat-square"></a>
+    <a href="pom.xml"><img alt="HSQLDB" src="https://img.shields.io/badge/HSQLDB-245CA6?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-A Java Servlet and JSP application for managing pizzeria clients, pizza makers and orders.
+> 🕰️ **2017 project.** The instructions use the original toolchain. Use an isolated local environment.
 
-> **Historical example · 2017.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+## 🧾 Follow an order
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+Create a sample client and a pizza maker, then add an order that links them to a pizza. Change the order in the UI and reopen the list to check the saved values.
+
+The [creation servlet](src/main/java/servlets/AddOrder.java) and [edit servlet](src/main/java/servlets/EditOrder.java) handle the two requests. Compare them with the [order model](src/main/java/models/Order.java) and [JDBC operations](src/main/java/utils/DAO.java) to see where the order fields are stored.
 
 ## Features
 
